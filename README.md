@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://kiri.ng/static/images/logos/logo.png" width="180" height="180" alt="Kiri Research Labs Logo" style="border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);"/>
+  <img src="https://kiri.ng/static/images/logos/logo.png" alt="Kiri Research Labs Logo"
   <br><br>
   <h1>Kiri Research Labs</h1>
   <p style="font-size: 1.1em; color: #6b7280;">
